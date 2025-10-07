@@ -1,0 +1,16 @@
+# Core vector + embeddings
+sentence-transformers>=3.0.0
+hnswlib>=0.8.0
+numpy>=1.26.0
+pillow>=10.3.0
+tqdm>=4.66.0
+
+# PDF text extraction
+pymupdf>=1.23.0
+
+# App + CLI
+streamlit>=1.36.0
+requests>=2.31.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+pyyaml>=6.0.1

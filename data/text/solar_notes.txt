@@ -1,0 +1,9 @@
+Solar PV Notes
+---------------
+A solar panel converts **sunlight** (photons) into **electricity** using the photovoltaic effect. 
+Key stages in a simple flow:
+- Sunlight hits the panel.
+- Excited electrons produce DC current.
+- An inverter converts DC to AC for household or grid use.
+
+Diagrams often show sunlight flowing to a **panel**, then electricity moving to loads.
